@@ -7,7 +7,7 @@
 - [static](#static)
 
 # front
-- [JS]($js)
+- [JS](#js)
 - [SCSS](#scss)
 
 ## init
