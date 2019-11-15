@@ -1,1 +1,1 @@
-Welcome to the db_aspell wiki!
+Witaj w db_aspell wiki!
